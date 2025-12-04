@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+**/build/
+out/
+
+# Android/IntelliJ
+.idea/
+*.iml
+local.properties
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# NDK / External builds
+.cxx/
+externalNativeBuild/
+captures/
+
+# Logs
+*.log
